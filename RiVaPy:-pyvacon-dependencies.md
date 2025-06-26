@@ -1,4 +1,8 @@
 Subject to approval.
+Here we keep a current record of functionalities that are currently dependent on the pyvacon package.
+This table was developed in the context of developping further the feature/ir_bootstraping branch which includes a rivapy wrapper of pyvacon to bootstrap interest rate curves for various instruments.
+
+
 
 | Hierarchy |                  | File                             | dependant on pyvacon [Y/N] | Notes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 |-----------|------------------|----------------------------------|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
