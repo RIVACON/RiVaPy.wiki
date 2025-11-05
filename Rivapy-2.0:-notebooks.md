@@ -1,8 +1,6 @@
-Subject to approval.  
+
 Notebooks to be updated after the release of rivapy2.0.
 
- Outer pipes  Cell padding 
-No sorting
 | Hierarchy             | Subfolder   | File                                          | Functional with Rivapy2.0 [Y/N] | Notes                                                                                                                                                                       | Last editor                                |
 | --------------------- | ----------- | --------------------------------------------- | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
 | notebooks_draft       | instruments | American_plain_vanilla_option_pricing         | N                               | DiscountCurve plotting function needs update. AmericanPdePricing Data class not available.                                                                                  | 2022.03.01 traktor31                       |
